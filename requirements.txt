@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+pydantic
+pymupdf
+pytesseract
+pillow
+openpyxl
+python-docx
+python-pptx
+pandas
+numpy
+sqlalchemy
+openai

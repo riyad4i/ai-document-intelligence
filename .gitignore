@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+*.db
+data/uploads/
+backend/evaluation/results/
+# Local database and generated files
+data/
+.DS_Store

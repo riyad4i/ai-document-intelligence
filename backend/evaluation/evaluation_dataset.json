@@ -1,0 +1,78 @@
+
+{
+  "dataset_name": "AI Document Intelligence Evaluation Dataset",
+  "version": "1.0",
+  "description": "Labeled invoice samples with expected extraction values for evaluating invoice extraction accuracy.",
+  "samples": [
+    {
+      "id": "INV-TEST-001",
+      "document_type": "invoice",
+      "text": "Invoice Number: INV-1001\nInvoice Date: 2026-12-20\nSupplier: ABC Technologies\nCustomer: XYZ Company\nSubtotal: $1,000.00\nTax: $100.00\nTotal: $1,100.00",
+      "expected": {
+        "invoice_number": "INV-1001",
+        "invoice_date": "2026-12-20",
+        "supplier_name": "ABC Technologies",
+        "customer_name": "XYZ Company",
+        "subtotal": "1000.00",
+        "tax": "100.00",
+        "total": "1100.00"
+      }
+    },
+    {
+      "id": "INV-TEST-002",
+      "document_type": "invoice",
+      "text": "Invoice No: INV-200\nInvoice Date: 2026-11-15\nVendor: Test Vendor\nBill To: Test Customer\nSubtotal: 500\nTax: 50\nTotal: 550",
+      "expected": {
+        "invoice_number": "INV-200",
+        "invoice_date": "2026-11-15",
+        "supplier_name": "Test Vendor",
+        "customer_name": "Test Customer",
+        "subtotal": "500",
+        "tax": "50",
+        "total": "550"
+      }
+    },
+    {
+      "id": "INV-TEST-003",
+      "document_type": "invoice",
+      "text": "Invoice Number: TECH-300\nInvoice Date: 2026-10-05\nSupplier: Tech Solutions Ltd\nCustomer: Global Services\nSubtotal: 2,500.00\nTax: 250.00\nTotal: 2,750.00",
+      "expected": {
+        "invoice_number": "TECH-300",
+        "invoice_date": "2026-10-05",
+        "supplier_name": "Tech Solutions Ltd",
+        "customer_name": "Global Services",
+        "subtotal": "2500.00",
+        "tax": "250.00",
+        "total": "2750.00"
+      }
+    },
+    {
+      "id": "INV-TEST-004",
+      "document_type": "invoice",
+      "text": "Invoice #: ABC/400\nInvoice Date: 2026-09-12\nSupplier: ABC Supplies\nCustomer: Retail Store\nSubtotal: $750.50\nTax: $75.05\nTotal: $825.55",
+      "expected": {
+        "invoice_number": "ABC/400",
+        "invoice_date": "2026-09-12",
+        "supplier_name": "ABC Supplies",
+        "customer_name": "Retail Store",
+        "subtotal": "750.50",
+        "tax": "75.05",
+        "total": "825.55"
+      }
+    },
+    {
+      "id": "INV-TEST-005",
+      "document_type": "invoice",
+      "text": "Invoice Number: INV-500\nInvoice Date: 2026-08-01\nSupplier: Sample Company\nCustomer: Demo Client\nSubtotal: 1200\nTax: 0\nTotal: 1200",
+      "expected": {
+        "invoice_number": "INV-500",
+        "invoice_date": "2026-08-01",
+        "supplier_name": "Sample Company",
+        "customer_name": "Demo Client",
+        "subtotal": "1200",
+        "tax": "0",
+        "total": "1200"
+      }
+    }
+  ]
+}
